@@ -1,0 +1,7 @@
+# HYVORA Backend — Python dependencies
+# Install with: pip install -r requirements.txt
+
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.0
+numpy>=1.24
